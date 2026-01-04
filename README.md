@@ -30,7 +30,3 @@ here is the link: https://drive.google.com/file/d/1u25nTlmgkux0pfBd4sM2Mb7C10HXj
 2. Open in Android Studio
 3. Sync Gradle
 4. Run on emulator or device
-
----
-
-Built for learning and interview preparation 💪
